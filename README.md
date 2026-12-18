@@ -45,4 +45,4 @@ Mac, or `Get-FileHash FrameJob-<version>-x64-setup.exe` in PowerShell on Windows
 ## Free and Pro
 
 FrameJob is free to use with the basic frames and PNG export. Pro adds every frame, 3D tilt, transparent
-backgrounds, JPG and WebP export up to 4×, saved presets and web page capture, for a one-time price.
+backgrounds, JPG and WebP export up to 4×, saved presets, rearranging screenshots and web page capture, for a one-time price.
