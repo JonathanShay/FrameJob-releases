@@ -8,10 +8,14 @@ This repository holds the downloads and the update list. The code is kept elsewh
 
 ## Download
 
-Get the latest `.dmg` from [Releases](https://github.com/JonathanShay/FrameJob-releases/releases/latest).
-macOS 12 or later, Apple silicon (M1 or newer). A Windows version is on the way.
+Get the latest version from [Releases](https://github.com/JonathanShay/FrameJob-releases/releases/latest):
 
-## Install
+- **Mac:** `FrameJob-<version>.dmg`. macOS 12 or later, Apple silicon (M1 or newer).
+- **Windows:** `FrameJob-<version>-x64-setup.exe`. Windows 10 or 11, 64-bit.
+
+Or use it in your browser at [framejob.app](https://framejob.app), with nothing to install.
+
+## Install on a Mac
 
 FrameJob is signed with its own certificate, not yet by Apple, so macOS asks you to confirm it once:
 
@@ -23,8 +27,19 @@ FrameJob is signed with its own certificate, not yet by Apple, so macOS asks you
 After that it opens normally, and it updates itself: when a new version is out, an update button appears in its
 top bar.
 
-To check a download, compare its SHA-256 (`shasum -a 256 FrameJob-<version>.dmg` in Terminal) with the one in
-the release notes.
+## Install on Windows
+
+FrameJob isn't signed by Microsoft yet, so Windows asks you to confirm it once:
+
+1. Run `FrameJob-<version>-x64-setup.exe`. It installs for you alone, so no administrator password is needed.
+2. Windows says **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
+
+After that it opens normally from the Start menu, and it updates itself the same way.
+
+## Check a download
+
+Compare its SHA-256 with the one in the release notes: `shasum -a 256 FrameJob-<version>.dmg` in Terminal on a
+Mac, or `Get-FileHash FrameJob-<version>-x64-setup.exe` in PowerShell on Windows.
 
 ## Free and Pro
 
