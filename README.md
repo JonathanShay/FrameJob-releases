@@ -18,7 +18,7 @@ Or use it in your browser at [framejob.app](https://framejob.app), with nothing 
 
 ## Install on a Mac
 
-FrameJob is signed with its own certificate but not yet notarised by Apple, so macOS asks you to confirm it once:
+FrameJob is signed with its own certificate but not yet notarized by Apple, so macOS asks you to confirm it once:
 
 1. Open `FrameJob-<version>.dmg` and drag **FrameJob** onto **Applications**.
 2. Open FrameJob from Applications. macOS says **“FrameJob” Not Opened. Apple could not verify “FrameJob” is free of malware…**
