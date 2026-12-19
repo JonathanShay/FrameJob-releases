@@ -12,6 +12,7 @@ Get the latest version from [Releases](https://github.com/JonathanShay/FrameJob-
 
 - **Mac:** `FrameJob-<version>.dmg`. macOS 12 or later, Apple silicon (M1 or newer).
 - **Windows:** `FrameJob-<version>-x64-setup.exe`. Windows 10 or 11, 64-bit.
+  Already have the .NET Desktop Runtime 8 or later? `FrameJob-<version>-x64-lite.exe` is the same app at 13 MB.
 
 Or use it in your browser at [framejob.app](https://framejob.app), with nothing to install.
 
